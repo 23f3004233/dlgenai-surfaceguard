@@ -13,7 +13,8 @@
 **Student Roll No:** `23f3004233`  
 **Weights & Biases Project Entity:** `23f3004233-t32026`  
 **Official Kaggle Competition:** Industrial Surface Defect Detection  
-**Best Verified Competition Public LB Score:** **0.70470** (Passing Cutoff: 0.6500)
+**Best Verified Competition Public LB Score:** **0.70470** (Passing Cutoff: 0.6500)  
+**Live Interactive Demo (Hugging Face Spaces):** [Try SurfaceGuard AI live](https://huggingface.co/spaces/23F3004233/surfaceguard-ai) (running on ZeroGPU, open for anyone to upload or test steel strips)
 
 ---
 
