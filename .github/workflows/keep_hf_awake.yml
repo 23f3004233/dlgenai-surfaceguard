@@ -1,0 +1,16 @@
+name: Keep Hugging Face Space Awake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+jobs:
+  ping-hf-space:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping SurfaceGuard AI Hugging Face Space
+        run: |
+          echo "Pinging https://23f3004233-surfaceguard-ai.hf.space/ ..."
+          curl -fsSL --max-time 60 -o /dev/null -w "HTTP %{http_code} (%{time_total}s)\n" \
+            "https://23f3004233-surfaceguard-ai.hf.space/"
